@@ -10,6 +10,9 @@ import {
 } from '@/lib/safety';
 import { Language } from '@/lib/i18n';
 
+export const dynamic = 'force-dynamic';
+export const maxDuration = 30;
+
 const SYSTEM_INSTRUCTION = `You are Semak Dulu, an AI digital safety analyzer for Malaysian internship offers.
 Analyze the offer and evaluate its legitimacy with realistic, balanced judgment.
 

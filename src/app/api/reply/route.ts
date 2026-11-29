@@ -3,6 +3,9 @@ import { GoogleGenAI } from '@google/genai';
 import { Language } from '@/lib/i18n';
 import { SAMPLE_SUSPICIOUS, SAMPLE_CALMER, generateIntentionReply } from '@/lib/safety';
 
+export const dynamic = 'force-dynamic';
+export const maxDuration = 30;
+
 export type ReplyIntention = 'accept' | 'request_info' | 'reject';
 
 const REPLY_SYSTEM_INSTRUCTION = `You are Semak Dulu's AI Safety Action Assistant for Malaysian university students.
